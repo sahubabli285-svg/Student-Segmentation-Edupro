@@ -6,7 +6,7 @@ st.set_page_config(page_title="EduPro Dashboard", layout="wide")
 st.title("🎓 EduPro: Student Smart Dashboard")
 
 try:
-    df = pd.read_csv('data/clustered_users.csv')
+    df = pd.read_csv('clustered_users.csv')
     user_id = st.sidebar.selectbox("Student ID:", df['UserID'].unique())
     user_data = df[df['UserID'] == user_id].iloc[0]
 

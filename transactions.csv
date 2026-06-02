@@ -1,0 +1,5 @@
+UserID,CourseID,Amount,CompletionRate
+U1,C1,499,0.85
+U1,C5,599,0.40
+U2,C4,999,0.90
+U3,C2,1499,0.75
